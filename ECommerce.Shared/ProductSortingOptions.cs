@@ -6,6 +6,8 @@ using System.Threading.Tasks;
 
 namespace ECommerce.Shared
 {
+
+
     public enum ProductSortingOptions
     {
         NameAsc = 1,
